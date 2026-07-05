@@ -1,0 +1,17 @@
+{
+  "name": "stellar-forge",
+  "version": "1.0.0",
+  "description": "Stellar Forge - a browser idle/incremental game with vertical and horizontal progression.",
+  "type": "module",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node tests/logic.test.mjs && node tests/server.test.mjs",
+    "test:browser": "node --experimental-websocket tests/browser.smoke.mjs",
+    "screenshot": "node --experimental-websocket tests/screenshot.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
